@@ -2,6 +2,11 @@
 
 Actividad interactiva para **Exploración práctica de modelos**. Mantiene el patrón de las actividades de Clase 1 y Clase 2: práctica individual con retroalimentación inmediata y un tablero docente sincronizado en tiempo real.
 
+## Enlaces publicados
+
+- Estudiantes: https://fjmoyao.github.io/model-match/estudiante.html
+- Profesor: https://fjmoyao.github.io/model-match/profesor.html
+
 ## Qué practica
 
 Model Match no evalúa nombres de versiones ni precios. Entrena el criterio para enrutar una tarea según cinco preguntas profesionales:
@@ -48,12 +53,12 @@ Desde la raíz del repositorio:
 python -m http.server 8080
 ```
 
-Abrir:
+Abrir localmente:
 
 - Estudiantes: `http://localhost:8080/docs/slides/clase-3-exploracion-modelos/model-match/estudiante.html`
 - Profesor: `http://localhost:8080/docs/slides/clase-3-exploracion-modelos/model-match/profesor.html`
 
-Para una clase real, publica ambos archivos en el mismo sitio HTTP/HTTPS y comparte el enlace de `estudiante.html`. La actividad no funciona correctamente cuando se abre con `file://`.
+En clase, proyecta el enlace publicado de `profesor.html` y comparte el de `estudiante.html`. Ambos están alojados en el mismo origen mediante GitHub Pages; Firebase se usa únicamente para sincronizar los resultados. La actividad no funciona correctamente cuando se abre con `file://`.
 
 ## Datos en tiempo real
 
